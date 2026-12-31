@@ -65,7 +65,7 @@ Code: https://github.com/Second-Harmonic-Generation/SHG-PW-G-Coupled
 &nbsp;
 
 <details>
-  <summary><a href="#6-boundry-conditions"><i><b>6. Boundary Conditions</b></i></a></summary>
+  <summary><a href="#6-boundary-conditions"><i><b>6. Boundary Conditions</b></i></a></summary>
   <div style="padding-left: 20px; line-height: 1.2;">
     &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="#61-our-contribution-1">6.1. Our Contribution (1)</a>
   </div>
@@ -197,7 +197,7 @@ To efficiently analyze Second Harmonic Generation (SHG) in a KTP crystal modeled
 </p>
 
 
-# 6. Boundry Conditions  
+# 6. Boundary Conditions  
 In the KTP crystal, the input and output faces undergo convective and radiative cooling, allowing heat to dissipate efficiently from these surfaces. Since the lateral surfaces are in contact with a cooling system, only conductive heat transfer occurs at these boundaries, maintaining a constant temperature. As a result, there are no mathematical complexities associated with lateral surface boundary conditions. Heat transfer within crystal occurs exclusively through conduction, since it is a solid. Additionally, we need to carefully determine the boundary conditions of the crystal's axis for accurate modeling.
 
 <p align="center">
@@ -250,7 +250,7 @@ The thermal behavior in SHG can be accurately described by the heat equation:
   </tr>
 </table>
 
-In our next three publications, we investigate different configurations of key parameters in the model: 
+In the following three publications, we investigate different configurations of key parameters in the model: 
 - The **heat source $(S)$** can be either continuous or pulsed, representing different energy input conditions. 
 - The **thermal conductivity $(K)$** may be constant or vary with temperature, reflecting more realistic material behavior. 
 - **Boundary conditions** can be either approximations or set with higher accuracy, depending on the system's constraints. 
@@ -276,7 +276,7 @@ During SHG, a crystal is subjected to laser radiation, the temperature at variou
   <img src="https://raw.githubusercontent.com/Second-Harmonic-Generation/SHG-Documentation/main/images/readme_images/image09.png" alt="Image 9" width="75%">
 </p>
 
-<p align="center"> <strong>Figure 9.</strong> Schematic of the phase mismatch due to temprature gradient within the crystal. In different crystals the wavefronts may be convex or concave. This figure shows a concave wavefront.</p>
+<p align="center"> <strong>Figure 9.</strong> Schematic of the phase mismatch due to temperature gradient within the crystal. In different crystals the wavefronts may be convex or concave. This figure shows a concave wavefront.</p>
 
 Phase is a function of temperature and it is clear that due to the presence of the phase difference in the electromagnetic field equations, this quantity is very effective in determining the efficiency of the SHG. In this way, heat and electromagnetic waves are related indirectly. We can effectively integrate heat considerations into electromagnetic equations, thereby advancing our comprehension of how thermal effects impact the efficiency of nonlinear optical phenomena.
 
