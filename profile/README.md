@@ -20,6 +20,17 @@
 
 &nbsp;
 
+## Recent publications (2026)
+
+**1. Extensible open-source toolkit suite for studying second-harmonic generation: a case study of depleted pulsed Gaussian wave SHG.** *Applied Optics* 65(33), 11614.<br>
+Paper: https://doi.org/10.1364/AO.607129<br>
+Code: https://github.com/Second-Harmonic-Generation/SHG-PW-G-Ideal<br>
+Archived version: https://doi.org/10.5281/zenodo.23304359
+
+**2. Heat-coupled type-II long-pulse second-harmonic generation: a model incorporating thermally induced phase mismatch and thermal lensing.** *Applied Optics* 65(31), 10983.<br>
+Paper: https://doi.org/10.1364/AO.614394<br>
+Code: https://github.com/Second-Harmonic-Generation/SHG-PW-G-Coupled
+
 
 
 ***Table of Contents***
